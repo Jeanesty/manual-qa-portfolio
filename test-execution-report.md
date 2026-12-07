@@ -14,7 +14,7 @@
 | Test Case ID | Test Scenario | Expected Result | Actual Result | Status |
 |---|---|---|---|---|
 | TC-001 | Login with valid credentials | User successfully logs in | Successfully redirected to Products page | PASS |
-| TC-002 | Login with invalid username | Error message should appear | Pending execution | NOT TESTED |
+| TC-002 | Login with invalid username | Error message should appear and login should be rejected | Epic sadface: Username and password do not match any user in this service | PASS |
 | TC-004 | Login with empty username | Username required message should appear | Pending execution | NOT TESTED |
 
 ## Observations
@@ -25,7 +25,11 @@
 - Result: PASS
 
 ### TC-002 – Invalid Username
-- Pending execution.
+- Entered an invalid username: invalid_user
+- Entered the password: secret_sauce
+- The application rejected the login attempt.
+- Displayed error: "Epic sadface: Username and password do not match any user in this service"
+- Result: PASS
 
 ### TC-004 – Empty Username
 - Pending execution.
